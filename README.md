@@ -1,59 +1,36 @@
 # Eduvera
 
-Modern Learning Platform for Students and Training Centers.
+**Modern learning platform for students and training centers.**
 
-## 📱 Download
+🌐 **Website:** https://eduvera.pro
+▶️ **Google Play:** https://play.google.com/store/apps/details?id=pro.eduvera.app
+📦 **Android APK (v1.0.0):** [Releases](https://github.com/mohamed200025/Eduvera-app/releases)
 
-Download the latest Android APK from the Releases section:
-
-https://github.com/mohamed200025/Eduvera-app/releases
-
----
+> This repository hosts the public presentation and Android release (APK) of the Eduvera app.
 
 ## Features
 
-- Course Management
-- Student Dashboard
-- Instructor Dashboard
-- Mobile Learning
-- Authentication System
-- Community Features
-- Educational Content Platform
-
----
+- Course management
+- Student dashboard
+- Instructor dashboard
+- Mobile learning
+- Authentication system
+- Community features
+- Educational content platform
 
 ## Technologies
 
 - Flutter
 - Firebase
-- Node.js
-- Express.js
+- Node.js / Express.js
 - Supabase
-
----
-
-## Current Version
-
-Version: 1.0.0
-
----
-
-## Screenshots
-
-Screenshots will be added soon.
-
----
 
 ## Developer
 
-Mohamed Ournani
+**Mohamed Ournani** — Full-Stack & Flutter Developer, Founder of Eduvera
 
-Full Stack & Flutter Developer
-
-Portfolio:
-https://mohamed-portfolio-self.vercel.app
-
----
+- Portfolio: https://mohamed-portfolio-self.vercel.app
+- LinkedIn: https://www.linkedin.com/in/mohamed-ournani-9871722a1
 
 ## License
 
